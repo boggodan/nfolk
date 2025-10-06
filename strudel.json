@@ -1,1 +1,33 @@
-
+{
+  "baldur": [
+    "/baldur/1.wav",
+    "/baldur/2.wav",
+    "/baldur/3.wav"
+  ],
+  "flutes": [
+    "/flutes/1.wav",
+    "/flutes/2.wav",
+    "/flutes/3.wav",
+    "/flutes/4.wav"
+  ],
+  "frame": [
+    "/frame/1.wav",
+    "/frame/2.wav",
+    "/frame/3.wav"
+  ],
+  "gonch": [
+    "/gonch/1.wav",
+    "/gonch/2.wav",
+    "/gonch/3.wav",
+    "/gonch/4.wav",
+    "/gonch/5.wav"
+  ],
+  "hurdy": [
+    "/hurdy/1.wav",
+    "/hurdy/2.wav",
+    "/hurdy/3.wav"
+  ],
+  "wolfwav": [
+    "/wolfwav/wolf.wav"
+  ]
+}
