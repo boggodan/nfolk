@@ -27,6 +27,16 @@
     "/hurdy/2.wav",
     "/hurdy/3.wav"
   ],
+  "whistle": [
+    "/whistle/1.wav",
+    "/whistle/2.wav"
+  ],
+  "darkflute": [
+    "/darkflute/1.wav",
+    "/darkflute/2.wav",
+    "/darkflute/3.wav",
+    "/darkflute/4.wav"
+  ],
   "wolfwav": [
     "/wolfwav/wolf.wav"
   ]
